@@ -29,11 +29,11 @@ after agreement with the product owner.
 
 [Sprint 1 Burndown Chart]
 
----
-
 ### Sprint 1 Retrospective
 
 [Sprint 1 Retrospective]
+
+---
 
 # Release 2 – Release Planning
 
@@ -65,8 +65,6 @@ after agreement with the product owner.
 ### Burndown Chart
 
 [Sprint 2 Burndown Chart]
-
----
 
 ### Sprint 2 Retrospective
 
