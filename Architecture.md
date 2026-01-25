@@ -53,6 +53,7 @@ and relationships.
 # Concordia Open Data API
 As an open data platform maintained by Concordia, the data it offers will likely be updated and accurate. The API is also able to provide extra information that would be useful for concordians specifically such as alternate building names: 
 <img width="491" height="233" alt="image" src="https://github.com/user-attachments/assets/bb2d4a85-5578-4458-a155-28de3e374c5a" />
+
 The API is open and free to use, requiring no authentication or licensing fees, which simplifies development and avoids long-term dependency on a commercial provider while also avoid privacy issues.
 
 However, since the API is not designed specifically for navigating purposes, it will still need to be paired with a mapping/routing provider. Additionally, the API does not seem to allow seemless integration of existing student schedules. We would still need to manually create mock schedules just like with Google Calendar.
