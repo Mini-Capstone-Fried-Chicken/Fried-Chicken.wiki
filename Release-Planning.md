@@ -20,24 +20,24 @@ No user stories were completed during Sprint 1 , as this Sprint focused on plann
 | US-2.2 |  |  | PUSHED TO SPRINT 2 |
 | US-2.3 |  |  | PUSHED TO SPRINT 2 |
 | US-2.4 |  |  | PUSHED TO SPRINT 2 | 
-| US-3.1 |  |
-| US-3.2 |  |
-| US-3.3 |  |
-| US-3.4 |  |
-| US-3.5 |  |
-| US-3.6 |  |
-| US-4.1 |  |
-| US-4.2 |  |
-| US-4.3 |  |
-| US-4.4 |  |
-| US-5.1 |  |
-| US-5.2 |  |
-| US-5.3 |  |
-| US-5.4 |  |
-| US-5.5 |  |
-| US-5.6 |  |
-| US-6.1 |  |
-| US-6.2 |  |
+| US-3.1 |  |  | PUSHED TO SPRINT 3 | 
+| US-3.2 |  |  | PUSHED TO SPRINT 3 | 
+| US-3.3 |  |  | PUSHED TO SPRINT 3 | 
+| US-3.4 |  |  | PUSHED TO SPRINT 3 | 
+| US-3.5 |  |  | PUSHED TO SPRINT 3 | 
+| US-3.6 |  |  | PUSHED TO SPRINT 3 | 
+| US-4.1 |  |  | PUSHED TO SPRINT 4 | 
+| US-4.2 |  |  | PUSHED TO SPRINT 4 | 
+| US-4.3 |  |  | PUSHED TO SPRINT 4 | 
+| US-4.4 |  |  | PUSHED TO SPRINT 4 | 
+| US-5.1 |  |  | PUSHED TO SPRINT 5 | 
+| US-5.2 |  |  | PUSHED TO SPRINT 5 | 
+| US-5.3 |  |  | PUSHED TO SPRINT 5 | 
+| US-5.4 |  |  | PUSHED TO SPRINT 5 | 
+| US-5.5 |  |  | PUSHED TO SPRINT 5 | 
+| US-5.6 |  |  | PUSHED TO SPRINT 5 | 
+| US-6.1 |  |  | PUSHED TO SPRINT 6 | 
+| US-6.2 |  |  | PUSHED TO SPRINT 6 | 
 | **Total** | | **17** | **9 Completed** |
 
 ### Sprint Velocity
