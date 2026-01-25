@@ -59,5 +59,5 @@ This section presents the UI mockups corresponding to user stories planned for e
 Allows users to register and log in to the system.
 
 **Mockup:**
-[Login Page Mockup]
+<img width="2732" height="2048" alt="image" src="https://github.com/user-attachments/assets/88d8cc33-756d-4a4f-ac6e-28eed15d66e7" />
 
