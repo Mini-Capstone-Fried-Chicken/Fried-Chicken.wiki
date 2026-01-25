@@ -12,20 +12,32 @@ No user stories were completed during Sprint 1 , as this Sprint focused on plann
 
 | Story ID | Actual USP | Planned USP | Status |
 |--------|---------|-------------|--------|
-| US-1.1 |  | 8 | DONE |
-| US-1.2 |  | 3 | PUSHED TO SPRINT 2 |
-| US-1.3 |  | 5 | REMOVED |
-| US-1.3 |  | 1 | DONE |
-| US-2.1 |  |
-| US-2.2 |  |
-| US-2.3 |  | 
-| US-2.4 |  |
-| US-2.4 |  |
-| US-2.4 |  |
-| US-2.4 |  |
-| US-2.4 |  |
-| US-2.4 |  |
-v
+| US-1.1 |  |  | PUSHED TO SPRINT 2 |
+| US-1.2 |  |  | PUSHED TO SPRINT 2 |
+| US-1.3 |  |  | PUSHED TO SPRINT 2 |
+| US-1.3 |  |  | PUSHED TO SPRINT 2 |
+| US-2.1 |  |  | PUSHED TO SPRINT 2 |
+| US-2.2 |  |  | PUSHED TO SPRINT 2 |
+| US-2.3 |  |  | PUSHED TO SPRINT 2 |
+| US-2.4 |  |  | PUSHED TO SPRINT 2 | 
+| US-3.1 |  |
+| US-3.2 |  |
+| US-3.3 |  |
+| US-3.4 |  |
+| US-3.5 |  |
+| US-3.6 |  |
+| US-4.1 |  |
+| US-4.2 |  |
+| US-4.3 |  |
+| US-4.4 |  |
+| US-5.1 |  |
+| US-5.2 |  |
+| US-5.3 |  |
+| US-5.4 |  |
+| US-5.5 |  |
+| US-5.6 |  |
+| US-6.1 |  |
+| US-6.2 |  |
 | **Total** | | **17** | **9 Completed** |
 
 ### Sprint Velocity
