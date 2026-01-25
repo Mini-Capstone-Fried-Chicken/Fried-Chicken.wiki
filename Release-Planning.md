@@ -55,6 +55,11 @@ No user stories were completed during Sprint 1 , as this Sprint focused on plann
 
 [Sprint 1 Retrospective]
 
+**Keep doing:** Daily scrum.
+**Start doing:** Standing up during scrum.
+**Stop doing:** Playing League of Legends during group work sessions.
+**Do more of:** Updating JIRA tasks.
+**Do less of:** Micromanaging by PM.
 ---
 
 # Release 2 – Release Planning
