@@ -2,11 +2,11 @@
 
 ## Sprint 1 Summary
 
-This sprint focused on delivering feature X and feature Y.This sprint focused on delivering feature X and Y. [Talk a bit more about what happened this sprint. What problems you faced, and what you had to do in response. What stories were pushed back. What
-stories were brought forward and a brief reason for all this].
-During this sprint, we encountered challenges related to [briefly describe issues].
-As a result, some user stories were pushed to the next sprint, while others were removed
-after agreement with the product owner.
+This sprint focused on GitHub repository setup. We assigned organization permissions to members of this project, created yml scripts for GitHub workflows, organized our GitHub Wiki according to the SOEN390-documentation-template, created our project Backlog in GitHub Projects (user stories were made for all project requirements as well as their sub-tasks and acceptance criteria), defined potential users of our app and typical tasks they would perform on our app, generated UI mockups for US-1 that will be implemented in Sprint 2, and began the architectural design of our app in addition to exploring external APIs and frameworks such as Google Maps API, Concordia Open Data API, MappedIn, ArcGIS, Flutter libraries, Firebase. 
+
+During this sprint, we encountered challenges related to deciding how to implement feature #3 - Directions to my next class. It required thorough discussions as a group as well as with our TA which approach was best for mobile application. As a result of our discussions, we concluded to implement feature #3 (to be continued).
+
+No user stories were completed during Sprint 1 , as this Sprint focused on planning the trajectory of our project and creating user stories. During Sprint 2, we intend to complete Epic-1: Access Personalized Dashboard and Epic-2: Explore the Campus Map after agreement with the product owner. 
 
 ### Sprint 1 User Stories
 
@@ -14,14 +14,24 @@ after agreement with the product owner.
 |--------|---------|-------------|--------|
 | US-1.1 |  | 8 | DONE |
 | US-1.2 |  | 3 | PUSHED TO SPRINT 2 |
-| US-1.5 |  | 5 | REMOVED |
+| US-1.3 |  | 5 | REMOVED |
 | US-1.3 |  | 1 | DONE |
+| US-2.1 |  |
+| US-2.2 |  |
+| US-2.3 |  | 
+| US-2.4 |  |
+| US-2.4 |  |
+| US-2.4 |  |
+| US-2.4 |  |
+| US-2.4 |  |
+| US-2.4 |  |
+v
 | **Total** | | **17** | **9 Completed** |
 
 ### Sprint Velocity
 
 **Project velocity after Sprint 1:**  
-9 USPs completed out of 17 planned  
+0 USPs completed out of 37 planned  
 - 3 USPs pushed to next sprint  
 - 5 USPs removed after product owner approval
 
