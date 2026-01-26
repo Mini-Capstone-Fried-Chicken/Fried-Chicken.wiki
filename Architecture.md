@@ -16,7 +16,8 @@ This system adopts a layered architectural style.
 ## Domain Model
 
 [Domain Model]
-
+<img width="787" height="441" alt="Domain Model" src="https://github.com/user-attachments/assets/8f8f540b-d7a0-4849-bd19-da75f295280b" />
+)
 ---
 
 ## Component Diagram
