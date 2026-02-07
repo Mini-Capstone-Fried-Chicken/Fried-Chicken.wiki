@@ -6,7 +6,7 @@ This sprint focused on GitHub repository setup. We assigned organization permiss
 
 During this sprint, we encountered challenges related to deciding how to implement feature #3 - Directions to my next class. It required thorough discussions as a group as well as with our TA which approach was best for mobile application. As a result of our discussions, we concluded to implement feature #3 (to be continued).
 
-No user stories were completed during Sprint 1 , as this Sprint focused on planning the trajectory of our project and creating user stories. During Sprint 2, we intend to complete Epic-1: Access Personalized Dashboard and Epic-2: Explore the Campus Map after agreement with the product owner. 
+No user stories were completed during Sprint 1 , as this Sprint focused on planning the trajectory of our project and creating user stories. During Sprint 2, we intend to complete EPIC-1: Access Personalized Dashboard and EPIC-2: Explore the Campus Map after agreement with the product owner. 
 
 ### Sprint 1 User Stories
 
@@ -62,15 +62,16 @@ No user stories were completed during Sprint 1 , as this Sprint focused on plann
 **Do less of:** Micromanaging by PM.
 ---
 
-# Release 2 – Release Planning
-
 ## Sprint 2 Summary
 
-This sprint focused on delivering feature X and feature Y.This sprint focused on delivering feature X and Y. [Talk a bit more about what happened this sprint. What problems you faced, and what you had to do in response. What stories were pushed back. What
-stories were brought forward and a brief reason for all this].
-During this sprint, we encountered challenges related to [briefly describe issues].
-As a result, some user stories were pushed to the next sprint, while others were removed
-after agreement with the product owner.
+This sprint focus on delivering EPIC-1: Access personnalised dashboard and EPIC-2: Explore Campus Map. 
+
+EPIC-1 was about allowing a user to create an account with our app that's stored on a cloud database called Firebase or continue as a guest. Account creation is not part of the requirements, however our team decided accounts would allow a more personalized user experience by being able to save preferences, settings and upload custom schedules. Our account creation and login simply requires an email and a password, and our login page also offers the option to reset an account's password (the backend for this was not implemented in Release #1). To finalize our first iteration of EPIC-1, UI tests were written to ensure that UI components such as buttons and text appear correctly on the home page and login/sign up pages. 
+
+EPIC-2 was about allowing a user to explore the SGW and Loyola Campus on an interactive outdoor map. The frontend team implemented the mockups for outdoor navigation, which included a navigation bar, highlighting on Google Maps which building the user is currently situated in, and a toggle button to switch between campus views. The backend team was responsible for integrating the Google Maps API with our flutter app, rendering the indoor floor plans with the provided SVG files, and live location tracking. 
+
+During this sprint, we encountered challenges with the division of tasks due to User Stories that contained duplicate information which resulted in a few team members working on variations of the same User Story. As a result, this encouraged our team to thoroughly review the User Stories for EPIC-3 that will be implemented in Sprint 3. 
+
 
 ### Sprint 2 User Stories
 
